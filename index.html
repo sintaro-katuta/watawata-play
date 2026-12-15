@@ -3,13 +3,14 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
   <title>わたわた</title>
-  <script type="module" crossorigin src="./assets/index-BjDKjxiK.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-sH5icEC2.css">
+  <script type="module" crossorigin src="./assets/index-iXzn7QrC.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-D4Ij_ggV.css">
 
   <body>
     <main>
       <div id="scene"></div>
       <div id="intro">
+        <button id="transfer">記録の引っ越し</button>
         <h1 aria-label="わたわた"><span>わ</span><span>た</span><span>わ</span><span>た</span></h1>
         <button id="play" disabled>準備中…</button>
         <button hidden id="alternate"></button>
@@ -32,6 +33,7 @@
         </footer>
         <div id="toast" role="status"></div>
       </div>
+      <input hidden id="saveFile" type="file" accept=".json,application/json" />
       <dialog aria-labelledby="heading">
         <div class="head">
           <strong id="heading"></strong><button id="close" aria-label="閉じる">×</button>
