@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="ja">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+  <title>わたわた</title>
+  <script type="module" crossorigin src="./assets/index-BjDKjxiK.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-sH5icEC2.css">
+
+  <body>
+    <main>
+      <div id="scene"></div>
+      <div id="intro">
+        <h1 aria-label="わたわた"><span>わ</span><span>た</span><span>わ</span><span>た</span></h1>
+        <button id="play" disabled>準備中…</button>
+        <button hidden id="alternate"></button>
+        <p id="hint">ふたりで綿の山をわた玉にしよう</p>
+      </div>
+      <div id="game" hidden>
+        <header>
+          <button id="stock" aria-label="わた玉の内訳"></button>
+          <button id="bar"></button>
+          <div class="room">
+            <button id="prev" aria-label="左へ">‹</button><b id="room"></b
+            ><button id="next" aria-label="右へ">›</button>
+          </div>
+        </header>
+        <button id="orders" hidden>なめこの作戦 ›</button><button id="status"></button>
+        <footer>
+          <button data-page="図鑑"><img alt="" src="./art/book.png" />図鑑</button>
+          <button data-page="強化"><img alt="" src="./art/upgrade.png" />強化</button>
+          <button data-page="設備"><img alt="" src="./art/settings.png" />設備</button>
+        </footer>
+        <div id="toast" role="status"></div>
+      </div>
+      <dialog aria-labelledby="heading">
+        <div class="head">
+          <strong id="heading"></strong><button id="close" aria-label="閉じる">×</button>
+        </div>
+        <section></section>
+      </dialog>
+    </main>
+  </body>
+</html>
