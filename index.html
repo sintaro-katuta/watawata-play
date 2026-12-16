@@ -3,8 +3,8 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
   <title>わたわた</title>
-  <script type="module" crossorigin src="./assets/index-D9t7jUH0.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-DNnHhqZv.css">
+  <script type="module" crossorigin src="./assets/index-DGUMoRdg.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-mZeqdvIb.css">
 
   <body>
     <main>
@@ -20,16 +20,16 @@
         <header>
           <button id="stock" aria-label="わた玉の内訳"></button>
           <button id="bar"></button>
-          <div class="room">
-            <button id="prev" aria-label="左へ">‹</button><b id="room"></b
-            ><button id="next" aria-label="右へ">›</button>
-          </div>
+          <div class="room"><b id="room"></b></div>
         </header>
+        <button id="prev" class="travel"><b aria-hidden="true">‹</b><span></span></button>
+        <button id="next" class="travel"><b aria-hidden="true">›</b><span></span></button>
+        <button id="pushWheel" hidden></button>
         <button id="orders" hidden>なめこの作戦 ›</button><button id="status"></button>
         <footer>
           <button data-page="図鑑"><img alt="" src="./art/book.png" />図鑑</button>
           <button data-page="強化"><img alt="" src="./art/upgrade.png" />強化</button>
-          <button data-page="設備"><img alt="" src="./art/settings.png" />設備</button>
+          <button data-page="設定"><img alt="" src="./art/settings.png" />設定</button>
         </footer>
         <div id="toast" role="status"></div>
       </div>
@@ -39,6 +39,7 @@
           <strong id="heading"></strong><button id="close" aria-label="閉じる">×</button>
         </div>
         <section></section>
+        <div class="bottomActions"><button id="closeBottom">× 閉じる</button></div>
       </dialog>
     </main>
   </body>
