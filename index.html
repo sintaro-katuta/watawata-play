@@ -3,8 +3,8 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
   <title>わたわた</title>
-  <script type="module" crossorigin src="./assets/index-DGUMoRdg.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-mZeqdvIb.css">
+  <script type="module" crossorigin src="./assets/index-CXl5ZNnz.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-TMiPlE5m.css">
 
   <body>
     <main>
@@ -24,7 +24,6 @@
         </header>
         <button id="prev" class="travel"><b aria-hidden="true">‹</b><span></span></button>
         <button id="next" class="travel"><b aria-hidden="true">›</b><span></span></button>
-        <button id="pushWheel" hidden></button>
         <button id="orders" hidden>なめこの作戦 ›</button><button id="status"></button>
         <footer>
           <button data-page="図鑑"><img alt="" src="./art/book.png" />図鑑</button>
@@ -36,10 +35,32 @@
       <input hidden id="saveFile" type="file" accept=".json,application/json" />
       <dialog aria-labelledby="heading">
         <div class="head">
-          <strong id="heading"></strong><button id="close" aria-label="閉じる">×</button>
+          <strong id="heading"></strong>
         </div>
         <section></section>
-        <div class="bottomActions"><button id="closeBottom">× 閉じる</button></div>
+        <div class="bottomActions">
+          <div class="zoom">
+            <button data-camera="home" aria-label="中心に戻る">
+              <svg
+                width="26"
+                height="26"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                aria-hidden="true"
+              >
+                <circle cx="12" cy="12" r="8" />
+                <circle cx="12" cy="12" r="2" fill="currentColor" />
+                <path d="M12 1v5m0 12v5M1 12h5m12 0h5" />
+              </svg>
+            </button>
+            <button data-camera="out" aria-label="縮小">−</button
+            ><button data-camera="in" aria-label="拡大">＋</button>
+          </div>
+          <button id="closeBottom">× 閉じる</button>
+        </div>
       </dialog>
     </main>
   </body>
